@@ -63,3 +63,32 @@ Once installed, you should install two official extension packs, one for WSL and
 1. Install the [WSL Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack).
 
 1. Then, install the [NodeJS Extension Pack](https://marketplace.visualstudio.com/items?itemName=waderyan.nodejs-extension-pack) **in WSL** and not locally.
+
+## Setup the Wrathspriter Repository
+
+Navigate to a good folder to clone the repository into:
+```bash
+mkdir ~/git && cd ~/git
+```
+
+Clone the `Apexal/wrathspriter` repository there:
+```bash
+git clone https://github.com/Apexal/wrathspriter.git
+```
+
+Navigate to the repository folder:
+```bash
+cd wrathspriter
+```
+
+Install all of the dependencies:
+```bash
+npm install
+```
+
+Start the development server:
+```bash
+npm start
+```
+
+If everything works, a tab to `localhost:3000` will be opened in your default browser and you should see the webapp!
