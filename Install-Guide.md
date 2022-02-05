@@ -50,6 +50,16 @@ nvm install --lts
 
 See [here](https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-wsl) for more details and troubleshooting.
 
+You now have access to Node on WSL! You can test this by opening a Node REPL with the `node` command.
+
 ## Install Visual Studio Code with Extensions
 
-It is **highly** recommended that you use Microsoft's Visual Studio Code editor (not Visual Studio IDE) as it is really well integrated with both WSL and TypeScript... since these are all Microsoft's!
+It is **highly** recommended that you use Microsoft's Visual Studio Code editor (not Visual Studio IDE) as it is really well integrated with both WSL and TypeScript since these are all Microsoft-made.
+
+Install Visual Studio Code for Windows directly [here](https://code.visualstudio.com/sha/download?build=stable&os=win32-x64-user).
+
+Once installed, you should install two official extension packs, one for WSL and one for NodeJS.
+
+1. Install the [WSL Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack).
+
+1. Then, install the [NodeJS Extension Pack](https://marketplace.visualstudio.com/items?itemName=waderyan.nodejs-extension-pack) **in WSL** and not locally.
