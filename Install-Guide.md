@@ -62,7 +62,15 @@ Once installed, you should install two official extension packs, one for WSL and
 
 1. Install the [WSL Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack).
 
+1. Open a new WSL window in VSCode via the bottom left
+
 1. Then, install the [NodeJS Extension Pack](https://marketplace.visualstudio.com/items?itemName=waderyan.nodejs-extension-pack) **in WSL** and not locally.
+
+<details>
+<summary>View a screen recording of steps 2 and 3</summary>
+
+![](https://raw.githubusercontent.com/Apexal/wrathspriter/project-creation/public/node_vscode.gif)
+</details>
 
 ## Setup the Wrathspriter Repository
 
