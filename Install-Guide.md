@@ -26,3 +26,7 @@ nvm install --lts
 ```
 
 See [here](https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-wsl) for more details and troubleshooting.
+
+## Install Visual Studio Code with Extensions
+
+It is **highly** recommended that you use Microsoft's Visual Studio Code editor (not Visual Studio IDE) as it is really well integrated with both WSL and TypeScript... since these are all Microsoft's!
