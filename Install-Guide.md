@@ -6,6 +6,29 @@ wsl --install
 ```
 See [here](https://docs.microsoft.com/en-us/windows/wsl/install) for more details and troubleshooting.
 
+You now have Ubuntu installed through WSL! All of the references to commands in the rest of this document are to be run in the WSL command prompt. You can access this via the Search Menu by searching for either `wsl` or `Ubuntu`.
+
+## Setup Git on WSL
+
+You might already have Git installed and configured on Windows, but you'll need to do so on WSL since you'll be working through there.
+
+Install Git via apt:
+```bash
+sudo apt-get install git
+```
+
+Configure your name:
+```bash
+git config --global user.name "Your First and Last Name"
+```
+
+Configure your email and be sure to **use the same email you use for GitHub**:
+```bash
+git config --global user.email "youremail@domain.com"
+```
+
+You can now use git commands from the WSL terminal!
+
 ## Install NVM and Node
 
 The developer tooling we use uses Node for pretty much everything! The recommended way to install it is via Node Version Manager (nvm).
