@@ -74,7 +74,7 @@ Once installed, you should install two official extension packs, one for WSL and
 
 ## Setup the Wrathspriter Repository
 
-Navigate to a good folder to clone the repository into:
+Navigate to a good folder in the WSL filesystem to clone the repository into:
 ```bash
 mkdir ~/git && cd ~/git
 ```
